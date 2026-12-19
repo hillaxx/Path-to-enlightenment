@@ -1,0 +1,14 @@
+{
+  "name": "Path of Enlightenment",
+  "short_name": "Enlightenment",
+  "description": "Buddhism Journey Academy: lessons, book library, meditation and reflection.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101C30",
+  "theme_color": "#101C30",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
